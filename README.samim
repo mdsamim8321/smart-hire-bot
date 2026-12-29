@@ -1,0 +1,50 @@
+🤖 Smart Hire Bot
+
+AI-Powered Interview Preparation and Resume Analysis Platform
+
+Smart Hire Bot is an AI-based platform designed to help students, freshers, and job seekers prepare for interviews, analyze their resumes, practice assessments, and improve their interview performance.
+
+🚀 Key Features
+
+- **Resume Analysis:** Analyze resumes and identify important skills and qualifications.
+- **AI Interview Preparation:** Helps users prepare for job interviews.
+- **MCQ Assessment:** Practice multiple-choice questions.
+- **Personalized Improvement:** Provides suggestions to improve interview preparation.
+- **User Dashboard:** Access interview preparation and assessment features.
+- **Job Preparation:** Helps students and freshers prepare for career opportunities.
+
+🛠️ Technologies Used
+
+- Python
+- Flask
+- HTML5
+- CSS3
+- JavaScript
+- MySQL
+
+📂 Project Structure
+
+text
+Smart-Hire-Bot/
+│
+├── api/
+├── static/
+├── templates/
+├── question.py
+├── mcq_dataset.py
+├── init_admin.py
+├── requirements.txt
+├── vercel.json
+└── README.md
+
+🎯 Project Objective
+
+The main objective of Smart Hire Bot is to provide an AI-powered career preparation platform that helps students and job seekers improve their resumes, practice interview questions, and develop confidence for job opportunities.
+
+👨‍💻 Developer
+MD SAMIM
+B.Tech – Computer Science Engineering (AI & Data Science)
+
+⭐ Support
+
+If you find this project useful, consider giving it a star on GitHub!
